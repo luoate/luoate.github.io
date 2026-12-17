@@ -3,50 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Luo 的个人主页和开源项目。">
-  <meta name="theme-color" content="#fafafa">
+  <meta name="description" content="Luo 的个人主页，收录桌面工具、自动化与开源项目。">
+  <meta name="theme-color" content="#f6f8f7">
   <title>Luo 的主页</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="terminal" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="3"/><path d="M3 11h26m-20 5 4 3-4 3m8 0h6"/></symbol>
+    <symbol id="battery" viewBox="0 0 32 32"><rect x="3" y="9" width="23" height="14" rx="3"/><path d="M29 13v6m-14-8-4 6h5l-2 4 7-8h-5"/></symbol>
+    <symbol id="power" viewBox="0 0 32 32"><path d="M5 25V15m7 10V9m7 16V13m7 12V5M3 28h26"/></symbol>
+    <symbol id="play" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="4"/><path d="m13 11 9 5-9 5z"/></symbol>
+    <symbol id="pet" viewBox="0 0 32 32"><path d="m6 14 1-9 7 5h4l7-5 1 9c5 10-1 14-10 14S1 24 6 14z"/><path d="M11 18h1m8 0h1m-8 5q3 3 6 0"/></symbol>
+    <symbol id="shield" viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7-5 11-11 14C10 26 5 22 5 15V7z m-5 13 4 4 7-8"/></symbol>
+  </svg>
   <a class="skip" href="#projects">跳至项目</a>
   <div class="page">
     <header class="header">
-      <a class="home" href="./" aria-label="luoate 首页">luoate</a>
-      <nav aria-label="主导航">
-        <a href="#projects">项目</a>
-        <a href="https://github.com/luoate">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
+      <a class="home" href="./"><span class="mark" aria-hidden="true">L</span> luoate</a>
+      <nav aria-label="主导航"><a href="#projects">项目</a><a href="https://github.com/luoate">GitHub <span aria-hidden="true">↗</span></a></nav>
     </header>
     <main>
       <section class="intro" aria-labelledby="name">
         <h1 id="name">Luo</h1>
-        <p>我在做 Windows 桌面工具、自动化和一些系统项目。这里放着部分开源作品。</p>
+        <p>我在做 Windows 桌面工具、自动化和开源项目。这里整理了几件做过的东西。</p>
       </section>
       <section id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <h2 id="projects-title">项目</h2>
-          <a href="https://github.com/luoate?tab=repositories">查看全部仓库 <span aria-hidden="true">↗</span></a>
+        <div class="section-heading"><h2 id="projects-title">项目</h2><a href="https://github.com/luoate?tab=repositories">全部仓库 <span aria-hidden="true">↗</span></a></div>
+        <div class="grid">
+          <a class="project" href="https://github.com/luoate/process-tray">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#terminal"/></svg></span><h3>ProcessTray</h3></div>
+            <p>Windows 托盘进程管理工具，可查看实时日志并清理进程树。</p>
+          </a>
+          <a class="project" href="https://github.com/luoate/BatteryDuo">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#battery"/></svg></span><h3>BatteryDuo</h3></div>
+            <p>通过 USB HID 读取无线鼠标和耳机电量，在系统托盘中查看。</p>
+          </a>
+          <a class="project" href="https://github.com/luoate/bupt-power">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#power"/></svg></span><h3>BUPT Power</h3></div>
+            <p>校园电量监控工具，电量偏低时自动发送邮件提醒。</p>
+          </a>
+          <a class="project" href="https://github.com/luoate/watchtogether">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#play"/></svg></span><h3>WatchTogether</h3></div>
+            <p>支持邀请朋友一起看片，提供多站点选片和播放进度同步。</p>
+          </a>
+          <a class="project" href="https://github.com/luoate/desktop-pet">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#pet"/></svg></span><h3>Desktop Pet</h3></div>
+            <p>Windows 桌宠，支持拖动、互动和切换形象。</p>
+          </a>
+          <a class="project" href="https://github.com/luoate/WebShellGuard">
+            <div class="project-head"><span class="icon"><svg aria-hidden="true"><use href="#shield"/></svg></span><h3>WebShellGuard</h3></div>
+            <p>基于 CodeBERT 的 PHP WebShell 检测平台，支持模型训练和检测记录管理。</p>
+          </a>
         </div>
-        <ul class="projects">
-          <li>
-            <h3><a href="https://github.com/luoate/process-tray">ProcessTray</a></h3>
-            <p>在 Windows 系统托盘里管理命令行服务，查看日志和进程资源占用。</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/luoate/BatteryDuo">BatteryDuo</a></h3>
-            <p>通过 USB HID 读取无线鼠标和耳机的电量，常驻 Windows 托盘。</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/luoate/bupt-power">BUPT Power</a></h3>
-            <p>校园电量监控工具，电量偏低时通过邮件提醒。</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/luoate/Cairnweave">Cairnweave</a></h3>
-            <p>用 TypeScript 构建的系统，管理事实与意图图谱、执行控制和审计记录。</p>
-          </li>
-        </ul>
       </section>
     </main>
     <footer>© Luo</footer>
