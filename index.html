@@ -3,105 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Luo 的个人主页，展示开源项目、桌面工具与系统实践。">
-  <meta name="theme-color" content="#f5f2eb">
-  <title>Luo — 个人主页</title>
+  <meta name="description" content="Luo 的个人主页和开源项目。">
+  <meta name="theme-color" content="#fafafa">
+  <title>Luo 的主页</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
-  <script src="./site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#projects">跳至项目</a>
-  <div class="shell">
-    <header class="topbar">
-      <a class="brand" href="#home" aria-label="Luo，返回首页">
-        <span class="brand-mark" aria-hidden="true">L.</span><span>Luo<span class="brand-dot">.</span></span>
-      </a>
+  <div class="page">
+    <header class="header">
+      <a class="home" href="./" aria-label="luoate 首页">luoate</a>
       <nav aria-label="主导航">
         <a href="#projects">项目</a>
-        <a href="#about">关于</a>
-        <a class="nav-github" href="https://github.com/luoate">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/luoate">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
-
-    <main id="home">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="signal"></span> PERSONAL PORTFOLIO</p>
-          <h1 id="hero-title">你好，我是 Luo。<br><span>把想法做成工具。</span></h1>
-          <p class="intro">关注桌面应用、自动化与系统设计。这里收集了我的开源项目和一些动手实践。</p>
-          <div class="hero-actions">
-            <a class="primary" href="#projects">探索项目 <span aria-hidden="true">↓</span></a>
-            <a class="secondary" href="https://github.com/luoate">访问 GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#71869b" opacity=".38"/></pattern>
-              <radialGradient id="orb" cx="30%" cy="24%" r="80%"><stop stop-color="#ffe2a0"/><stop offset=".32" stop-color="#ffad57"/><stop offset=".73" stop-color="#ec6534"/><stop offset="1" stop-color="#a63127"/></radialGradient>
-              <radialGradient id="halo"><stop stop-color="#fa8844" stop-opacity=".22"/><stop offset="1" stop-color="#fa8844" stop-opacity="0"/></radialGradient>
-              <clipPath id="sphere"><circle cx="255" cy="185" r="81"/></clipPath>
-            </defs>
-            <rect x="15" y="12" width="470" height="350" rx="18" fill="url(#dots)"/>
-            <circle cx="255" cy="185" r="155" fill="url(#halo)"/>
-            <g fill="none" stroke="#8fa5b6" stroke-width="1" opacity=".55">
-              <circle cx="255" cy="185" r="130" stroke-dasharray="3 6"/>
-              <ellipse cx="255" cy="185" rx="193" ry="59" transform="rotate(-25 255 185)"/>
-              <ellipse cx="255" cy="185" rx="183" ry="72" transform="rotate(34 255 185)"/>
-              <ellipse cx="255" cy="185" rx="157" ry="56" transform="rotate(78 255 185)"/>
-              <path d="M45 185h420M255 30v310" stroke-dasharray="2 7" opacity=".65"/>
-            </g>
-            <circle cx="255" cy="185" r="81" fill="url(#orb)"/>
-            <g clip-path="url(#sphere)" fill="none" stroke="#8d3425" stroke-width=".9" opacity=".4" transform="rotate(-24 255 185)">
-              <ellipse cx="255" cy="185" rx="25" ry="81"/><ellipse cx="255" cy="185" rx="53" ry="81"/>
-              <ellipse cx="255" cy="185" rx="81" ry="23"/><ellipse cx="255" cy="157" rx="76" ry="20"/><ellipse cx="255" cy="213" rx="76" ry="20"/>
-              <path d="M174 185h162M255 104v162"/>
-            </g>
-            <g fill="none" stroke="#ffad67" stroke-width="1.6"><path d="M81 237c25 24 108 8 181-27 81-38 135-85 131-108"/></g>
-            <g fill="#ffad67"><circle cx="88" cy="231" r="4"/><circle cx="393" cy="103" r="4"/><circle cx="339" cy="278" r="3"/></g>
-            <g fill="#a4b4c1" font-family="monospace" font-size="9" letter-spacing="1.5"><text x="29" y="35">FIG. 01</text><text x="362" y="341">ORBIT / 001</text></g>
-          </svg>
-        </div>
+    <main>
+      <section class="intro" aria-labelledby="name">
+        <h1 id="name">Luo</h1>
+        <p>我在做 Windows 桌面工具、自动化和一些系统项目。这里放着部分开源作品。</p>
       </section>
-
-      <section class="projects" id="projects" aria-labelledby="projects-title">
-        <div class="section-head">
-          <div><p class="kicker">01 / SELECTED WORK</p><h2 id="projects-title">精选项目<span class="heading-dot">.</span></h2></div>
-          <a class="all-link" href="https://github.com/luoate?tab=repositories">全部仓库 <span aria-hidden="true">↗</span></a>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">项目</h2>
+          <a href="https://github.com/luoate?tab=repositories">查看全部仓库 <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="filters" aria-label="项目分类" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">全部</button>
-          <button type="button" data-filter="desktop" aria-pressed="false">桌面工具</button>
-          <button type="button" data-filter="system" aria-pressed="false">系统实践</button>
-        </div>
-        <div class="project-grid">
-          <a class="card" data-category="desktop" href="https://github.com/luoate/process-tray">
-            <div class="card-top"><span class="project-icon orange" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="19" rx="3"/><path d="M4 11h24M9 16l3 3-3 3m6 0h6"/></svg></span><span class="card-arrow" aria-hidden="true">↗</span></div>
-            <h3>ProcessTray</h3><p>Windows 系统托盘进程管理工具，集中管理命令行服务与运行日志。</p><span class="tag">桌面工具</span>
-          </a>
-          <a class="card" data-category="desktop" href="https://github.com/luoate/BatteryDuo">
-            <div class="card-top"><span class="project-icon blue" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="9" width="23" height="14" rx="3"/><path d="M29 13v6m-14-8-4 6h5l-2 5 7-8h-5"/></svg></span><span class="card-arrow" aria-hidden="true">↗</span></div>
-            <h3>BatteryDuo</h3><p>轻量级 Windows 托盘应用，通过 USB HID 查看无线外设电量。</p><span class="tag">桌面工具</span>
-          </a>
-          <a class="card" data-category="system" href="https://github.com/luoate/bupt-power">
-            <div class="card-top"><span class="project-icon green" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 24V13m7 11V7m7 17V11m7 13V5"/><path d="M3 27h26"/></svg></span><span class="card-arrow" aria-hidden="true">↗</span></div>
-            <h3>BUPT Power</h3><p>校园电量监控与低电量邮件提醒，让电量变化更容易掌握。</p><span class="tag">系统实践</span>
-          </a>
-          <a class="card" data-category="system" href="https://github.com/luoate/Cairnweave">
-            <div class="card-top"><span class="project-icon purple" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="24" r="3"/><circle cx="26" cy="24" r="3"/><path d="m14 9-7 12m11-12 7 12M9 24h14"/></svg></span><span class="card-arrow" aria-hidden="true">↗</span></div>
-            <h3>Cairnweave</h3><p>基于 TypeScript 的系统，将事实与意图图谱、执行控制和审计连接起来。</p><span class="tag">系统实践</span>
-          </a>
-        </div>
-      </section>
-
-      <section class="about" id="about" aria-labelledby="about-title">
-        <div><p class="kicker">02 / ABOUT</p><h2 id="about-title">关于这里<span class="heading-dot">.</span></h2></div>
-        <p>这是我的个人项目索引。更多代码、更新和项目说明都可以在 GitHub 上找到。</p>
-        <a class="all-link" href="https://github.com/luoate">关注 Luo <span aria-hidden="true">↗</span></a>
+        <ul class="projects">
+          <li>
+            <h3><a href="https://github.com/luoate/process-tray">ProcessTray</a></h3>
+            <p>在 Windows 系统托盘里管理命令行服务，查看日志和进程资源占用。</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/luoate/BatteryDuo">BatteryDuo</a></h3>
+            <p>通过 USB HID 读取无线鼠标和耳机的电量，常驻 Windows 托盘。</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/luoate/bupt-power">BUPT Power</a></h3>
+            <p>校园电量监控工具，电量偏低时通过邮件提醒。</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/luoate/Cairnweave">Cairnweave</a></h3>
+            <p>用 TypeScript 构建的系统，管理事实与意图图谱、执行控制和审计记录。</p>
+          </li>
+        </ul>
       </section>
     </main>
-    <footer><span>© Luo</span><a href="#home">返回顶部 ↑</a></footer>
+    <footer>© Luo</footer>
   </div>
 </body>
 </html>
